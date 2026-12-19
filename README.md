@@ -29,7 +29,7 @@ The services hosted on the VPS are:
 
 |Service|Description|Technology|Status|
 |-------|-----------|----------|------|
-|My website|Website that hosts some info about me as well as parses all my GitHub repositories into list|Node.js & Nest.js|Active (under refactoring)|
+|My website|Website that hosts some info about me as well as parses all my GitHub repositories into list|Node.js & Next.js|Active (under refactoring)|
 |Vaultwarden|Unofficial Bitwarden-compatible password manager server in Rust|Docker, Rust|Active|
 |WireGuard VPN|VPN Tunnel that connects all my personal devices into one network and protects some of my internal services and routing DNS queries through Pi-hole.|WireGuard|Active|
 |Pi-hole DNS|DNS server providing DNS resolution and ad/tracker blocking for connected devices|Pi-hole, Docker|Active|
